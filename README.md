@@ -11,25 +11,25 @@ I build full-stack apps with **TypeScript**, **C#** and **.NET**. I like working
 
 <img align="left" width="78" src="./aica.svg" alt="">
 
-**AICA**&nbsp;<a href="https://github.com/rahel-swe/aica"><img src="./arrow-mint.svg" width="16" height="16" align="center" alt="Open AICA repository"></a> &nbsp; · &nbsp; TypeScript · Express · Workers AI<br>
+<a href="https://github.com/rahel-swe/aica"><strong>AICA</strong>&nbsp;<img src="./arrow-mint.svg" width="16" height="16" align="center" alt=""></a> &nbsp; · &nbsp; TypeScript · Express · Workers AI<br>
 A career guide that explains why a path fits your strengths and turns it into a learning plan.
 <br clear="left">
 
 <img align="left" width="78" src="./latoon.svg" alt="">
 
-**Latoon**&nbsp;<a href="https://github.com/rahel-swe/latoon"><img src="./arrow-coral.svg" width="16" height="16" align="center" alt="Open Latoon repository"></a> &nbsp; · &nbsp; Next.js · Bun · MongoDB<br>
+<a href="https://github.com/rahel-swe/latoon"><strong>Latoon</strong>&nbsp;<img src="./arrow-coral.svg" width="16" height="16" align="center" alt=""></a> &nbsp; · &nbsp; Next.js · Bun · MongoDB<br>
 A multilingual social feed with comments, reactions and bookmarks. The web app and API share Zod schemas.
 <br clear="left">
 
 <img align="left" width="78" src="./resolve-desk.svg" alt="">
 
-**ResolveDesk**&nbsp;<a href="https://github.com/rahel-swe/resolve-desk"><img src="./arrow-lavender.svg" width="16" height="16" align="center" alt="Open ResolveDesk repository"></a> &nbsp; · &nbsp; C# · ASP.NET Core 10 · PostgreSQL · Docker<br>
+<a href="https://github.com/rahel-swe/resolve-desk"><strong>ResolveDesk</strong>&nbsp;<img src="./arrow-lavender.svg" width="16" height="16" align="center" alt=""></a> &nbsp; · &nbsp; C# · ASP.NET Core 10 · PostgreSQL · Docker<br>
 A support queue that keeps each ticket’s owner, status and conversation together.
 <br clear="left">
 
 <img align="left" width="78" src="./ai-era-engineering.svg" alt="">
 
-**AI-Era Engineering**&nbsp;<a href="https://github.com/rahel-swe/ai-era-engineering"><img src="./arrow-coral.svg" width="16" height="16" align="center" alt="Open AI-Era Engineering repository"></a> &nbsp; · &nbsp; Engineering playbooks<br>
+<a href="https://github.com/rahel-swe/ai-era-engineering"><strong>AI-Era Engineering</strong>&nbsp;<img src="./arrow-coral.svg" width="16" height="16" align="center" alt=""></a> &nbsp; · &nbsp; Engineering playbooks<br>
 My field notes on tracking down bugs, testing assumptions and reviewing AI-generated patches.
 <br clear="left">
 
